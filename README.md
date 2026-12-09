@@ -1,15 +1,17 @@
-# Fastest word-length histogram in Node 22
+[![make.fun · u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c](https://make.fun/badge/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c.svg)](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c)
+[![rank](https://make.fun/badge/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/aquascapedepok/makefun-word-length-histogram/rank.svg)](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c)
+[![reward](https://make.fun/badge/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/aquascapedepok/makefun-word-length-histogram/reward.svg)](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c)
 
-Entry for the make.fun bounty "Fastest word-length histogram in Node 22"
-(https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c).
+# makefun-word-length-histogram
 
-Reads up to 64 MiB of text from stdin and prints a word-length histogram:
-a word is a maximal run of ASCII letters; for every length that occurs it
-prints one line `<length> <count>`, sorted by length ascending. Prints
-nothing when the input holds no words.
+Fastest word-length histogram in Node 22. Reads text from stdin and prints one "length count" line per word length, sorted ascending.
 
-Run: `node main.ts < input.txt`
+## Run it
 
-Single file, no dependencies, plain JavaScript inside `main.ts` so Node 22
-type-stripping runs it as-is. The program also reads the grader's
-`/input/*.in` file when `MAKEFUN_INPUT_DIR` is set.
+```sh
+node main.ts < input.txt
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c) as @aquascapedepok</sub>
